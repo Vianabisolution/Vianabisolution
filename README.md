@@ -33,12 +33,14 @@ Atualmente, desenvolvo projetos de Business Intelligence voltados à transforma�
 
 ## Portfólio de projetos
 
+
 | Projeto | Área de aplicação |
 |---|---|
-| Performance Comercial | Vendas, faturamento e metas |
+| [Performance Comercial](https://github.com/Vianabisolution/powerbi-performance-comercial) | Vendas, faturamento e metas |
 | Operações e Atendimento | Indicadores operacionais e chamados |
 | Locação de Veículos | Gestão automotiva e previsão |
 | Satisfação de Clientes — NPS | Indicadores e estatística descritiva |
+
 
 Projetos práticos e educacionais desenvolvidos para demonstrar competências em Business Intelligence.
 
